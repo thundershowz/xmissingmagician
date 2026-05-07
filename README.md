@@ -3,12 +3,11 @@
 
 STRAWPAGE SOON!
 _**SIGN MY ATABOOK!!**_ https://pl4yw1thm3.atabook.org/
-<img width="2000" height="1725" alt="DFSPAMTEN" src="https://github.com/user-attachments/assets/5af0d49c-606d-4dea-a81d-a8f8e52b36f8" />
+<img width="2000" height="1725" alt="<img width="782" height="622" alt="image" src="https://github.com/user-attachments/assets/ee9a57ce-cae9-43fb-9772-04e09a454df3" />
+" src="https://github.com/user-attachments/assets/5af0d49c-606d-4dea-a81d-a8f8e52b36f8" />
 IM A DEFERNULL TENNA kin BTW!!
 
 
-![clichere](https://github.com/user-attachments/assets/e6ec8793-51a9-4a00-a89f-5b7cb147d56b)
-## PAGE GETTING REWORKED!!
 
 
 
