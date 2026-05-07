@@ -3,7 +3,8 @@
 
 STRAWPAGE SOON!
 _**SIGN MY ATABOOK!!**_ https://pl4yw1thm3.atabook.org/
-<img width="782" height="622" alt="image" src="https://github.com/user-attachments/assets/ee9a57ce-cae9-43fb-9772-04e09a454df3" 
+<img width="782" height="622" alt="image" src="https://github.com/user-attachments/assets/71726dd2-d349-4d2f-87e8-6b725e3e48b8" />
+
 IM A DEFERNULL TENNA kin !!
 https://www.patreon.com/c/spxmt0nn
 
